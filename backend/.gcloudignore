@@ -1,0 +1,12 @@
+.gcloudignore
+.git
+.gitignore
+__pycache__/
+venv/
+env/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+logs.txt
+tmp/

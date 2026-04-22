@@ -1,0 +1,9 @@
+--- STARTING DEBUG ---
+Distinct Merchant IDs found in DB: ['shivamchauhaan2503@gmail.com']
+Using Merchant ID: shivamchauhaan2503@gmail.com
+MongoDB Product Count for shivamchauhaan2503@gmail.com: 135
+
+--- CHECKING VECTOR DB (Namespace: shivamchauhaan2503@gmail.com) ---
+Vector DB does not support stats description directly.
+
+--- TESTING SEARCH ---

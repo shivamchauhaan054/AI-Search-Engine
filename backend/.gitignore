@@ -1,0 +1,45 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+# Virtual Environment
+venv/
+env/
+ENV/
+.env
+.venv
+
+# Distribution / Packaging
+dist/
+build/
+develop-eggs/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+
+# Logs
+*.log
+
+# Unit test / coverage reports
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Sensitive keys and data
+# Note: User explicitly requested to keep CSVs
+# *.csv
+secrets.py
+google-credentials.json
+
+# System
+.DS_Store
+Thumbs.db

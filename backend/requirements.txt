@@ -1,0 +1,53 @@
+# Core LangGraph & LangChain
+langgraph
+langchain
+langchain-openai
+langchain-community
+openai
+
+# FastAPI & Web
+fastapi
+uvicorn[standard]
+sse-starlette
+httpx
+
+# Database
+sqlalchemy
+aiosqlite
+motor
+
+# Auth
+bcrypt
+PyJWT[crypto]
+
+# Data Validation
+pydantic
+pydantic-settings
+
+# Vector Database
+pinecone
+opensearch-py
+
+# Caching
+redis
+
+# Utilities
+python-dotenv
+tenacity
+structlog
+
+# Development
+pytest
+pytest-asyncio
+pytest-cov
+ruff
+mypy
+
+numpy
+pandas
+scikit-learn
+sentence-transformers
+rank-bm25
+faiss-cpu
+python-multipart
+pydantic[email]
